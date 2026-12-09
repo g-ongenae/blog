@@ -25,7 +25,7 @@ make build   # generate the lists, then build the site into public/
 | `make serve`         | `make generate`, then `zola serve` on all interfaces, port 1111.            |
 | `make sync-terminal` | Copies the shared terminal module from the about-me repository.             |
 | `npm test`           | Checks the router and the tree against the Zola build.                      |
-| `npm run check`      | Types, ESLint and Prettier.                                                 |
+| `npm run check`      | Types, Oxlint and Oxfmt.                                                    |
 | `npm run format`     | Formats the code (posts and templates are left alone).                      |
 | `zola check`         | Checks the site, including external links.                                  |
 
