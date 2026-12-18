@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "suppressions": {
+    "scripts/lib/content.ts": {
+      "exports": {
+        "LANGUAGES": {}
+      },
+      "types": {
+        "Extra": {}
+      }
+    }
+  }
+}
