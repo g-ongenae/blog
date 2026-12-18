@@ -23,6 +23,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
+      - run: npm run knip
       - run: make generate
       - run: zola check
       - run: zola build
