@@ -16,16 +16,18 @@ Here are the languages I speak or at least try:
 
 ## Summary
 
-**Total:** 1 <br>
-**AI-assisted:** 0 <br>
+**Total:** 2 <br>
+**AI-assisted:** 1 <br>
 **Languages:**
 
 - English 🇬🇧: 1
+- French 🇫🇷: 1
 
 ## Post list
 
 ### 2026
 
+- 2026-12-15 · [étude de Franglicisme - corneriser](@/speak/2026-12-15-corneriser.md) 🇫🇷
 - 2026-11-08 · [On counting](@/speak/2026-11-08-on-counting.md) 🇬🇧
 
-Last updated on 2026-11-08
+Last updated on 2026-12-15
