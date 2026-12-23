@@ -12,4 +12,9 @@ github_alerts = true
 # Instagram answers 429 Too Many Requests to unauthenticated checks from CI runners.
 # centremomboye.com fails the TLS handshake (expired certificate) since 2026-11-16;
 # drop it from this list once the site serves a valid certificate again.
-skip_prefixes = ["https://www.instagram.com/", "https://www.centremomboye.com/"]
+# Google Trends rate-limits automated checks of the comparison cited in Corneriser.
+skip_prefixes = [
+  "https://www.instagram.com/",
+  "https://www.centremomboye.com/",
+  "https://trends.google.fr/trends/explore?date=2021-12-15%202026-12-15&geo=FR&q=corneriser%2Ccorn%C3%A9riser&hl=fr",
+]
